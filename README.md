@@ -1,30 +1,14 @@
-# Welcome!! のぶのぎっとはぶ 🍎
-
-
-2020年よりプログラミング学習開始
+# Welcome!!
 
 ## bio（自己紹介）
-2020年からプログラミングを学習して学校の先生からフロントエンジニアになりました。
-学ぶことの楽しさと人の幸福や人生感を日々探求・実践しており、公認心理師の勉強もしております。
-いつかの新しい教育のため、子どもの未来の幸福のため、自己研鑽に励みます。
-
-学習用のRepositry一覧は[こちら](https://github.com/prog-learning)です.
-他の人の教材になるように随時Brushupもしております.
-
-https://github.com/prog-learning
+独学でプログラミングを学習し、数学の教員からWebエンジニアになりました。（2020年）
+好奇心が旺盛で新しい技術を使って社会貢献できることに喜びを感じます。
 
 ## can do（できること）
-HTML/CSS/Sass/JavaScript/React/Nextjs/TypeScript/Storybook/Firebase/git/GitHub/Notion
+TypeScript/React/Node.js/Golang/Python/Rust/GraphQL/git
 
-## interest（興味があるもの）
-lang:
-HTML/CSS/Sass/JavaScript/React/TypeScript/GraphQL/Node/Golang/git/GitHub/React Native
-
-XaaS/FW/lib:
-Notion/Nextjs//Storybook/Firebase/AWS Amplify/recoil/SWR/react-hook-form/styled-components/MUI/Antd/React Strap/
-
-others:
-プログラミング/Technology/数学/教育/脳科学/心理学/HSP/健康/BioHack/AntiAging/ルービックキューブ/Notion/スポーツ/ゲーム
+## hobby
+programming/exercise/poker/pychology/board game/digital game/alcohol
 
 ## links（リンク集）
 
